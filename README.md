@@ -14,9 +14,9 @@ Open <http://127.0.0.1:4174/>.
 
 ```text
 index.html      home page
-styles.css     site styles
-script.js      current year
+site-v3.css    site styles
+site-v2.js     current year
 resume.html    printable public profile sheet
-resume.css     profile sheet styles
+profile-v2.css profile sheet styles
 assets/        local visual assets
 ```
