@@ -1,22 +1,16 @@
-# usergrail.github.io
+# grail portfolio
 
-Minimal static portfolio for usergrail. The site has no build step, package manager, backend, database, or environment variables.
+Live at https://usergrail.github.io/. GitHub Pages publishes the generated HTML from the root of main.
 
-## Local preview
+## Preview locally
 
-```bash
-python -m http.server 4174
-```
+Run node portfolio/build.cjs with Node.js 18.17 or newer. Open portfolio/site/index.html. Local preview links work directly from disk.
 
-Open <http://127.0.0.1:4174/>.
+## Add a journal report
 
-## Structure
+1. Copy portfolio/REPORT-TEMPLATE.md into portfolio/source/reports/ and give it a lowercase, hyphenated filename.
+2. Write your title, summary, and report. Dates, repository links, and images are optional. Put the report image in portfolio/source/assets/ and include imageAlt. Use pinned: true to put a report at the top.
+3. Run node portfolio/build.cjs --pages to regenerate the published HTML and assets. The journal index and previous/next links update with the reports.
+4. Commit the source and generated files, then push to main. If you remove or rename a report, also remove its old generated journal page in that commit.
 
-```text
-index.html      home page
-site-v3.css    site styles
-site-v2.js     current year
-resume.html    printable public profile sheet
-profile-v2.css profile sheet styles
-assets/        local visual assets
-```
+Edit the templates under portfolio/source/pages/ and the styling under portfolio/source/assets/. Generated files at the repository root are replaced by the next build.

@@ -1,0 +1,17 @@
+<div class="report-page">
+  <article>
+    <header class="report-header">
+      <h1>{{reportName}}</h1>
+      <p class="lead">{{summary}}</p>
+{{dateLine}}
+{{repoLine}}
+    </header>
+{{art}}
+    <div class="copy report-markdown">{{reportText}}</div>
+  </article>
+  <nav class="pager" aria-label="Browse reports">
+{{previous}}
+    <a href="{{root}}journal/index.html">Journal index</a>
+{{next}}
+  </nav>
+</div>
